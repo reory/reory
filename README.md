@@ -12,9 +12,8 @@ Now I am focusing on creating clean and reliable Python applications that solve 
 ---
 
 ## 👨🏽‍🔬 I am currently working on
-- **Data Cleaning Engine**
-- A lightweight, modular, and extensible **data‑cleaning engine** built in Python.  
-Designed to normalise messy real‑world CSV data — names, emails, phone numbers, addresses, and postcodes — into a consistent, predictable format.
+- **Glacier Watcher**
+- A Python monitoring engine with a Reflex dashboard to process telemetry data and visualise hazard alerts.
 - I am also refining my existing apps with better UI Design, improved structure, and  more robust testing, including my HuggingFace-based app. [![Hugging Face Space](https://img.shields.io/badge/🤗%20HuggingFace-RAG%20App-blue)](https://reory-rag-library-ai.hf.space)
 - Check out my lightweight library [![PyPI - timesaver](https://img.shields.io/badge/PyPI-timesaver-3775A9?style=flat&color=3775A9)](https://pypi.org/project/timesaver)
 
